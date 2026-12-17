@@ -1,51 +1,33 @@
-## ecommerce-next15
+# Next.js Full-Stack E-Commerce Store
 
-The coding technologies used in this full-stack eCommerce project include:
+Full-stack e-commerce storefront and admin portal built with **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS**, **Shadcn UI**, **Sanity CMS**, **Drizzle ORM**, and **Zustand**.
 
-## Frontend:
+**Live Deployment:** [https://ecommerce-theta-teal.vercel.app](https://ecommerce-theta-teal.vercel.app)
 
-- Next.js 15 – Modern React framework for SSR (Server-Side Rendering) & SSG (Static Site Generation).
-- React 19 – Component-based UI development.
-- Tailwind CSS – Utility-first CSS framework for styling.
-- ShadcnUI – UI component library for modern and responsive design.
+## Tech Stack
 
-## State Management:
+- **Frontend**: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Shadcn UI
+- **State Management**: Zustand (`store.ts`)
+- **Backend & Data**: Next.js API Routes, Server Actions (`actions/`), Drizzle ORM (`drizzle.config.ts`), Sanity CMS
+- **Auth & Tooling**: `auth.ts` / `middleware.ts`, ESLint, Vercel
 
-Zustand – Lightweight and simple state management for handling app state.
+## Project Structure
 
-## Backend & APIs:
-
-Next.js API Routes – Backend logic and data fetching.
-
-## Payments & E-commerce Features:
-
-- Stripe – Payment gateway integration for secure transactions.
-- Advanced Filtering & Live Stock Updates – Likely using Next.js API or Zustand for dynamic updates.
-
-## Deployment & Hosting:
-
-# Likely deployed on Vercel (since Next.js is optimized for it).
-
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+- `app/(client)/` — Storefront pages, product catalog, and checkout flows
+- `app/admin/` — Admin management views
+- `app/api/` — Backend API endpoints
+- `actions/` & `lib/` — Server actions, Sanity helpers, and DB utilities
+- `components/` — Reusable Shadcn UI and storefront components
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/krishna-tech1/nextjs-ecommerce-store.git
+cd nextjs-ecommerce-store
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## License
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-
+Licensed under the [MIT License](./LICENSE).
